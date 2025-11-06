@@ -111,7 +111,8 @@ export interface MoodScanResponse {
   mood_score: number;
   emoji: string;
   explanation: string;
-  timestamp: string;
+  suggestions: string[];  // ✅ This was already here, but make sure it exists
+  timestamp?: string;
 }
 
 export async function scanMood(request: MoodScanRequest): Promise<MoodScanResponse> {
